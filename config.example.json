@@ -1,0 +1,10 @@
+{
+  "phone": "+50212345678",
+  "country_code": "+502", 
+  "actimo_url": "https://disresa.actimo.com",
+  "interval_minutes": 30,
+  "headless": true,
+  "read_delay_ms": 2500,
+  "enabled": true,
+  "log_level": "INFO"
+}

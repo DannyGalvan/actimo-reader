@@ -1,0 +1,47 @@
+# Entorno virtual
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.python-version
+
+# Build / distribución
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Test / cobertura / tooling
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Logs y archivos temporales
+logs/
+*.log
+*.tmp
+*.temp
+
+# Sesión y estado local
+session/
+bot_state.json
+
+# Configuración local sensible
+config.json
+config.local.json
+config.*.local.json
+
+# IDE / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
