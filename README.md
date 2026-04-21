@@ -137,8 +137,6 @@ Ejemplo (valores de muestra):
 ]
 ```
 
-Nota: No compartas ni publiques los valores reales de cookies.
-
 ## Comandos
 
 | Comando                        | Que hace                                  |
